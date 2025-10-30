@@ -1,0 +1,117 @@
+# packages in environment at /local/ball4916/opt/miniconda3/envs/us_gaze:
+#
+# Name                    Version                   Build  Channel
+annotation                0.1.0                    pypi_0    pypi
+backcall                  0.1.0                    py37_0  
+blas                      1.0                         mkl  
+bzip2                     1.0.6                h470a237_2    conda-forge
+ca-certificates           2018.03.07                    0  
+cairo                     1.14.12              h8948797_3  
+certifi                   2018.8.24                py37_1  
+cffi                      1.11.5           py37he75722e_1  
+cycler                    0.10.0                   pypi_0    pypi
+cython                    0.28.5           py37hf484d3e_0  
+dbus                      1.13.2               h714fa37_1  
+decorator                 4.3.0                    py37_0  
+expat                     2.2.6                he6710b0_0  
+ffmpeg                    4.0                  hcdf2ecd_0  
+fontconfig                2.13.0               h65d0f4c_6    conda-forge
+freeglut                  3.0.0                         4    conda-forge
+freetype                  2.9.1                h8a8886c_1  
+gettext                   0.19.8.1             h5e8e0c9_1    conda-forge
+giflib                    5.1.4                h470a237_1    conda-forge
+glib                      2.56.2               hd408876_0  
+graphite2                 1.3.12               hfc679d8_1    conda-forge
+gst-plugins-base          1.14.0               hbbd80ab_1  
+gstreamer                 1.14.0               hb453b48_1  
+harfbuzz                  1.8.8                hffaf4a1_0  
+hdf5                      1.10.2               hc401514_2    conda-forge
+icu                       58.2                 hfc679d8_0    conda-forge
+intel-openmp              2018.0.3                      0  
+ipython                   6.5.0                    py37_0  
+ipython_genutils          0.2.0                    py37_0  
+jasper                    2.0.14               h07fcdf6_1  
+jedi                      0.12.1                   py37_0  
+jpeg                      9b                   h024ee3a_2  
+kiwisolver                1.0.1                    pypi_0    pypi
+leptonica                 1.76.0               h1ccaaf6_4    conda-forge
+libedit                   3.1.20170329         h6b74fdf_2  
+libffi                    3.2.1                hd88cf55_4  
+libgcc-ng                 8.2.0                hdf63c60_1  
+libgfortran               3.0.0                         1    conda-forge
+libgfortran-ng            7.3.0                hdf63c60_0  
+libglu                    9.0.0                         0    conda-forge
+libiconv                  1.15                 h470a237_3    conda-forge
+libopencv                 3.4.2                hb342d67_1  
+libopus                   1.2.1                hb9ed12e_0  
+libpng                    1.6.34               hb9fc6fc_0  
+libstdcxx-ng              8.2.0                hdf63c60_1  
+libtiff                   4.0.9                he85c1e1_2  
+libuuid                   2.32.1               h470a237_2    conda-forge
+libvpx                    1.7.0                h439df22_0  
+libwebp                   0.5.2                         7    conda-forge
+libxcb                    1.13                 h470a237_2    conda-forge
+libxml2                   2.9.8                h422b904_4    conda-forge
+matplotlib                2.2.3                    pypi_0    pypi
+mkl                       2018.0.3                      1  
+mkl_fft                   1.0.4            py37h4414c95_1  
+mkl_random                1.0.1            py37h4414c95_1  
+ncurses                   6.1                  hf484d3e_0  
+ninja                     1.8.2            py37h6bb024c_1  
+numpy                     1.15.1           py37h1d66e8a_0  
+numpy-base                1.15.1           py37h81de0dd_0  
+olefile                   0.45.1                   py37_0  
+opencv                    3.4.2            py37h6fd60c2_1  
+openjpeg                  2.3.0                h0e734dc_3    conda-forge
+openssl                   1.0.2p               h14c3975_0  
+parso                     0.3.1                    py37_0  
+pcre                      8.42                 h439df22_0  
+pexpect                   4.6.0                    py37_0  
+pickleshare               0.7.4                    py37_0  
+pillow                    5.2.0            py37heded4f4_0  
+pip                       10.0.1                   py37_0  
+pixman                    0.34.0               h470a237_3    conda-forge
+prompt_toolkit            1.0.15                   py37_0  
+pthread-stubs             0.4                  h470a237_1    conda-forge
+ptyprocess                0.6.0                    py37_0  
+py-opencv                 3.4.2            py37hb342d67_1  
+pycparser                 2.18                     py37_1  
+pygments                  2.2.0                    py37_0  
+pyparsing                 2.2.0                    pypi_0    pypi
+pyqt                      5.9.2            py37h22d08a2_1  
+pytesseract               0.2.4                    pypi_0    pypi
+python                    3.7.0                hc3d631a_0  
+python-dateutil           2.7.3                    pypi_0    pypi
+python-levenshtein        0.12.0                   pypi_0    pypi
+pytorch                   0.4.1           py37_py36_py35_py27__9.0.176_7.1.2_2    pytorch
+pytz                      2018.5                   pypi_0    pypi
+pyyaml                    3.13             py37h14c3975_0  
+qt                        5.9.6                h8703b6f_2  
+readline                  7.0                  h7b6447c_5  
+scipy                     1.1.0                    pypi_0    pypi
+setuptools                40.2.0                   py37_0  
+simplegeneric             0.8.1                    py37_2  
+sip                       4.19.12          py37he6710b0_0  
+six                       1.11.0                   py37_1  
+sqlite                    3.24.0               h84994c4_0  
+tesseract                 3.05.01              h1ccaaf6_2    conda-forge
+tesserocr                 2.3.1                    pypi_0    pypi
+tk                        8.6.8                hbc83047_0  
+torchvision               0.2.1                    py37_1    pytorch
+traitlets                 4.3.2                    py37_0  
+wcwidth                   0.1.7                    py37_0  
+wheel                     0.31.1                   py37_0  
+xorg-kbproto              1.0.7                h470a237_2    conda-forge
+xorg-libice               1.0.9                h470a237_4    conda-forge
+xorg-libsm                1.2.2                h8c8a85c_6    conda-forge
+xorg-libx11               1.6.6                h470a237_0    conda-forge
+xorg-libxau               1.0.8                h470a237_6    conda-forge
+xorg-libxdmcp             1.1.2                h470a237_7    conda-forge
+xorg-libxext              1.3.3                h470a237_4    conda-forge
+xorg-libxrender           0.9.10               h470a237_2    conda-forge
+xorg-renderproto          0.11.1               h470a237_2    conda-forge
+xorg-xextproto            7.3.0                h470a237_2    conda-forge
+xorg-xproto               7.0.31               h470a237_7    conda-forge
+xz                        5.2.4                h14c3975_4  
+yaml                      0.1.7                had09818_2  
+zlib                      1.2.11               ha838bed_2  
